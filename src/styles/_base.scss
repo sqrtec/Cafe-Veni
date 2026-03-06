@@ -1,0 +1,235 @@
+@use '/src/styles/variables.scss' as v;
+
+
+/* Font English */
+@font-face {
+    font-family: 'Playfair Display';
+    src: url('../assets/fonts/PlayfairDisplay/PlayfairDisplay-Regular.woff2') format('woff2');
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Playfair Display';
+    src: url('../assets/fonts/PlayfairDisplay/PlayfairDisplay-Medium.woff2') format('woff2');
+    font-weight: 500;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Playfair Display';
+    src: url('../assets/fonts/PlayfairDisplay/PlayfairDisplay-Bold.woff2') format('woff2');
+    font-weight: 700;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Playfair Display';
+    src: url('../assets/fonts/PlayfairDisplay/PlayfairDisplay-ExtraBold.woff2') format('woff2');
+    font-weight: 800;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Playfair Display';
+    src: url('../assets/fonts/PlayfairDisplay/PlayfairDisplay-Black.woff2') format('woff2');
+    font-weight: 900;
+    font-style: normal;
+    font-display: swap;
+}
+
+/* Font Arabic */
+@font-face {
+    font-family: 'Alexandria';
+    src: url('../assets/fonts/Alexandria/Alexandria-Light.woff2') format('woff2');
+    font-weight: 300;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Alexandria';
+    src: url('../assets/fonts/Alexandria/Alexandria-Regular.woff2') format('woff2');
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+}
+@font-face {
+    font-family: 'Alexandria';
+    src: url('../assets/fonts/Alexandria/Alexandria-Medium.woff2') format('woff2');
+    font-weight: 500;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Alexandria';
+    src: url('../assets/fonts/Alexandria/Alexandria-Bold.woff2') format('woff2');
+    font-weight: 700;
+    font-style: normal;
+    font-display: swap;
+}
+@font-face {
+    font-family: 'Alexandria';
+    src: url('../assets/fonts/Alexandria/Alexandria-ExtraBold.woff2') format('woff2');
+    font-weight: 800;
+    font-style: normal;
+    font-display: swap;
+}
+
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: 'Alexandria', sans-serif;
+
+}
+.navbar-toggler {
+    border: none !important;
+    border-radius: 0 !important;
+}
+.title-sections {
+        color: v.$main_color;
+        font-weight: bold;
+        position: relative;
+        display: inline-block;
+        text-align: center;
+        font-size: 2.5em;
+
+        // &::after {
+        //     content: "";
+        //         position: absolute;
+        //         bottom: -15px;
+        //         right: 45%;
+        //         transform: translateX(-50%);
+        //         width: 80px;
+        //         height: 3px;
+        //         background-color: #c6282896;
+        //         border-radius: 10px;
+        // }
+}
+
+.style-info {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 15px;
+
+    i {
+        font-size: 25px;
+    }
+    h2 {
+        font-size: 18px;
+    }
+}
+
+.second-section {
+    .addres,
+    .hours-work,
+    .number-phone {
+        p {
+            margin-right: 60px;
+            color: v.$text_color;
+        }
+    }
+}
+.riyal {
+    width: 12px;
+}
+
+/* Mobile default */
+@media (max-width: 576px) {
+    header {
+        .overlay {
+            .overlay-content {   
+                h1 {
+                    font-size: 35px !important;
+                    margin-bottom: 20px !important;
+                }
+                p {
+                    font-size: 12px !important;
+                }
+            }
+        }
+    }
+    .about {
+        p {
+            font-size: 15px !important;
+        }
+    }
+
+    .title-sections {
+        &::after {
+            right: 35%;
+        }
+    }
+
+    .location {
+        .allsection {
+            grid-template-columns: 1fr !important; 
+            .first-section {
+                height: 300px !important;
+            }
+            .second-section {
+                .style-info {
+                    p {
+                        font-size: 12px !important;
+                    }
+                }
+            }
+        }
+    }
+
+    .contact {
+        .overlay {
+            .overlay-content {
+                h1 {
+                    font-size: 22px !important;
+                }
+                p {
+                    font-size: 12px !important;
+                }
+            }
+        }
+    }
+
+    footer {
+        .copy {
+            img {
+                width: 45px !important;
+                object-fit: cover;
+            }
+            p {
+                font-size: 12px !important;
+
+            }
+        }
+    }
+
+}
+
+@media (min-width: 576px) {
+    .location {
+        .allsection {
+            grid-template-columns: 1fr !important; 
+        }
+    }
+
+}
+/* Tablet */
+@media (min-width: 768px) {
+    .title-sections {
+        &::after {
+            right: 35%;
+        }
+    }
+    .location {
+        .allsection {
+            grid-template-columns: 1fr 1fr !important;
+        }
+    }
+}

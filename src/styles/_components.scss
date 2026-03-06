@@ -1,0 +1,361 @@
+@use '/src/styles/variables.scss' as v;
+@use './base';
+
+
+header {
+    background-image: url(/src/assets/images/IMG_6659.JPG);
+    background-repeat: no-repeat;
+    background-size: cover;
+    width: 100%;
+    height: 100vh;
+
+    nav {
+        background-color: v.$white;
+
+        .logo {
+            width: 90px;
+            height: auto;
+        }
+
+        .navbar-brand {
+            margin-right: 0 !important;
+        }
+
+        .navbar-nav {
+            .nav-link {
+                padding-left: 20px !important;
+
+                &:hover {
+                    color: v.$main_color !important;
+                }
+            }
+        }
+    }
+
+    .overlay { 
+        background-color: rgba(0, 0, 0, 0.8);
+        width: 100%;
+        height: 100%;
+
+        .overlay-content {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-direction: column;
+            text-align: center;
+            padding-top: 50vh;
+
+            h1 {
+                color: v.$white;
+                font-size: 70px;
+                margin-bottom: 25px;
+
+                span {
+                    color: v.$main_color;
+                }
+            }
+
+            p {
+                color: v.$color_seven;
+                font-size: 16px;
+                margin-bottom: 25px;
+            }
+
+            .buttons {
+                .btn-first,
+                .btn-second {
+                    text-decoration: none;
+                    margin-left: 20px;
+            }
+                .btn-first {
+                    background-color: v.$main_color;
+                    color: v.$white;
+                    transition: all 0.3s ease-in-out;
+
+                    &:hover,
+                    &:active,
+                    &:focus {
+                        background-color: v.$hover_color;
+                    }
+                }
+                .btn-second {
+                    background-color: v.$white;
+                    color: v.$main_color;
+                    transition: all 0.3s ease-in-out;
+
+                    &:hover,
+                    &:active,
+                    &:focus {
+                        background-color: v.$main_color;
+                        color: v.$white;
+                    }
+                }
+            }
+        }
+    }
+}
+
+.about {
+    text-align: center;
+    padding-top: 100px;
+    padding-bottom: 100px;
+
+    p {
+        font-size: 20px;
+        padding-top: 30px;
+        color: v.$text_color;
+        margin: 10px auto;
+    }
+}
+
+.services {
+    padding-top: 100px;
+    padding-bottom: 100px;
+    text-align: center;
+    background-color: v.$bg_section;
+
+    .card {
+        background-color: v.$white;
+        margin-top: 45px;
+        padding: 10px;
+        border-radius: 10px;
+        display: flex;
+        justify-content: flex-start;
+        align-items: center;
+        flex-direction: column;
+        text-align: center;
+        height: 25rem;
+
+        &:hover {
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+        }
+
+        .icon {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background-color: #eee;
+            padding: 15px;
+            border-radius: 50%;
+            width: 100px;
+            height: 100px;
+            margin-bottom: 20px;
+            margin-top: 20px;
+
+            img {
+                width: 50px;
+                height: 50px;
+                margin-bottom: 10px;
+            }
+        }
+
+        .card-ifo {
+            padding: 25px 15px;
+
+            h2 {
+                color: v.$main_color;
+                font-size: 24px;
+            }
+            p {
+                color: v.$text_color;
+                padding-top: 10px;
+            }
+        }
+    }
+}
+
+.gallery {
+    padding-top: 100px;
+    padding-bottom: 100px;
+
+    .gallery-item {
+        border-radius: 15px;
+        overflow: hidden;
+        box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+        transition: transform 0.3s ease, box-shadow 0.3s ease;
+
+        img {
+            width: 100%;
+            height: 260px;
+            object-fit: cover;
+        }
+
+        &:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 16px 35px rgba(0,0,0,0.12);
+        }
+    }
+}
+
+.location {
+    background-color: v.$bg_section;
+    height: 100%;
+
+    .allsection {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        height: 100%;
+
+        .first-section {
+            iframe {
+                width: 100%;
+                height: 100%;
+            }
+        }
+
+        .second-section {
+            padding: 45px;
+
+            h1 {
+                color: v.$main_color;
+                font-size: 30px;
+                margin-bottom: 35px;
+            }
+        }
+    }
+}
+
+.contact {
+    background: url(../assets/images/header.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 300px;
+
+    .overlay {
+        background-color: rgba(0, 0, 0, 0.75);
+        width: 100%;
+        height: 100%;
+
+
+        .overlay-content {
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            padding-top: 30px;
+
+            h1 {
+                color: v.$main_color;
+                font-size: 38px;
+                margin-bottom: 20px;
+                margin-top: 32px;
+            }
+
+            p {
+                color: v.$white;
+                font-size: 16px;
+            }
+            .buttons {
+                transition: all 0.3s ease-in-out;
+                display: flex;
+                justify-content: center;
+                align-items: center;
+                gap: 15px;
+                margin-top: 15px;
+
+                .btn-one {
+                    background-color: v.$main_color;
+                    color: v.$white;
+
+                    &:hover,
+                    &:active,
+                    &:focus {
+                        background-color: v.$hover_color;
+                    }
+                }
+
+                .btn-two {
+                    background-color: v.$white;
+                    color: v.$main_color;
+
+                    &:hover,
+                    &:active,
+                    &:focus {
+                        background-color: v.$main_color;
+                        color: v.$white;
+                    }
+                }
+            }
+        }
+    }
+}
+
+footer {
+    position: relative;
+    bottom: 0;
+    width: 100%;
+    background-color: v.$white;
+    height: 60px;
+    text-align: center;
+
+    .copy {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 15px;
+        gap: 10px;
+
+        img {
+            width: 90px;
+            height: auto;
+            object-fit: cover;
+        }
+
+        p {
+            margin-top: 10px;
+        }
+    }
+}
+
+
+// التعديل على تنسيقات اطار العمل
+.active {
+    color: v.$main_color !important;
+}
+
+
+// Menu Page
+.drinks {
+    .title-menu {
+        margin-bottom: 50px;
+        h1 {
+            text-align: center;
+            font-family: 'Playfair Display';
+            font-weight: 700;
+            padding: 15px;
+            margin-top: 25px;
+            color: v.$main_color;
+        }
+    }
+
+        .card-drinks {
+            h1 {
+                color: v.$main_color;
+                font-size: 30px;
+                font-family: 'Playfair Display' !important;
+            }
+            .menu-item {
+                display: flex !important;
+                justify-content: space-between;
+                align-items: center;
+                padding: 5px;
+                
+                .item-name {
+                    flex: 1;
+                    text-align: left;
+                    font-weight: 500;
+                    font-size: 15px
+                }
+                .item-price {
+                    flex: 1;
+                    text-align: center;
+                }
+                .item-name-ar {
+                    flex: 1;
+                    text-align: right;
+                    font-weight: 500;
+                    font-size: 15px;
+                }
+            }
+        }
+    }
