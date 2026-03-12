@@ -20,6 +20,11 @@ header {
         .navbar-brand {
             margin-right: 0 !important;
         }
+        .navbar-toggler {
+            &:focus {
+                box-shadow: none;
+            }
+        }
 
         .navbar-nav {
             .nav-link {
@@ -178,6 +183,7 @@ header {
             width: 100%;
             height: 260px;
             object-fit: cover;
+            object-position: bottom;
         }
 
         &:hover {
