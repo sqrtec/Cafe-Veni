@@ -211,6 +211,25 @@
         }
     }
 
+    .drinks {
+        .title-menu {
+            h1 {
+                font-size: 30px !important;
+            }
+        }
+
+        .card-drinks {
+            h1 {
+                font-size: 25px !important;
+            }
+            .menu-item {
+                .item-name,
+                .item-name-ar {
+                    font-size: 13px !important;
+                }
+            }
+        }
+    }
 }
 
 @media (min-width: 576px) {
